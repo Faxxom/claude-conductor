@@ -1,0 +1,15 @@
+{
+  "name": "conductor",
+  "owner": { "name": "Faxxom" },
+  "description": "A cost-aware, disciplined agentic working style for Claude Code — model routing plus an expensive-model operating loop.",
+  "plugins": [
+    {
+      "name": "conductor",
+      "source": "./plugins/conductor",
+      "description": "Model routing (route each task to the cheapest capable tier; escalate only at reasoning-inflection points) + an operating discipline (build loop, hard gates, divergence map) + a plan-then-handoff pattern so a frontier model plans and a cheaper model executes.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["model-routing", "cost", "tokens", "workflow", "discipline"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "conductor",
+  "description": "Route each task to the right Claude model tier, and run the expensive-model discipline (a build loop, hard gates, and a plan-then-handoff pattern) that makes the output worth it — so you stop burning premium tokens and weekly limits.",
+  "version": "0.1.0",
+  "author": { "name": "Faxxom" },
+  "license": "MIT",
+  "repository": "https://github.com/Faxxom/claude-conductor",
+  "keywords": ["model-routing", "cost", "tokens", "workflow", "discipline", "agent"]
+}
